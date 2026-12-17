@@ -4,15 +4,15 @@
     "url": "https://ingress.plus",
     "icon": "https://icons.duckduckgo.com/ip3/ingress.plus.ico",
     "slug": "ingress-plus",
-    "status": "down",
-    "uptime": "99.16%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.51%",
-    "time": 657,
-    "timeDay": 433,
-    "timeWeek": 575,
+    "status": "up",
+    "uptime": "99.13%",
+    "uptimeDay": "75.80%",
+    "uptimeWeek": "96.54%",
+    "uptimeMonth": "99.20%",
+    "uptimeYear": "99.44%",
+    "time": 656,
+    "timeDay": 489,
+    "timeWeek": 578,
     "timeMonth": 612,
     "timeYear": 639,
     "dailyMinutesDown": {
@@ -28,7 +28,7 @@
       "2026-09-05": 223,
       "2026-09-07": 2,
       "2026-09-06": 337,
-      "2026-12-17": 0
+      "2026-12-17": 348
     }
   }
 ]
