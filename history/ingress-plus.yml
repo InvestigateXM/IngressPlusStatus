@@ -1,7 +1,7 @@
 url: https://ingress.plus
-status: up
-code: 200
-responseTime: 770
-lastUpdated: 2026-12-19T01:49:38.700Z
+status: down
+code: 530
+responseTime: 58
+lastUpdated: 2026-12-19T05:55:41.815Z
 startTime: 2024-10-24T06:51:16.442Z
 generator: Upptime <https://github.com/upptime/upptime>
